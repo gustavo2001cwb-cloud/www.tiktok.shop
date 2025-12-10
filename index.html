@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<!-- saved from url=(0045)file:///C:/Users/gustavo/Downloads/index.html -->
+<html lang="pt-BR"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<title>PS5 – Oferta</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;background:#fff;color:#000}
+
+  /* Topo */
+  .top-bar{
+    display:flex;align-items:center;justify-content:space-between;
+    padding:14px;background:#fff;border-bottom:1px solid #eee;
+    position:sticky;top:0;z-index:20;
+  }
+  .top-bar .icons{display:flex;gap:18px;font-size:22px}
+
+  /* Carrossel */
+  .carousel{
+    display:flex;overflow-x:auto;scroll-snap-type:x mandatory;
+  }
+  .carousel::-webkit-scrollbar{display:none}
+  .slide{
+    flex:0 0 100%;scroll-snap-align:center;
+  }
+  .slide img{width:100%;display:block}
+
+  /* Card do preço */
+  .price-card{
+    background:linear-gradient(90deg,#ff4b6b,#ff3557);
+    padding:16px;color:#fff;
+  }
+  .price-big{font-size:32px;font-weight:700}
+  .old-price{text-decoration:line-through;opacity:.7;font-size:16px}
+  .row-between{display:flex;justify-content:space-between;align-items:center}
+
+  /* Conteúdo */
+  .content{padding:16px}
+
+  /* Escolha de cor */
+  .color-boxes{display:flex;gap:12px;margin-top:14px}
+  .color-option{
+    border:2px solid #ccc;border-radius:10px;padding:6px;
+    width:90px;text-align:center;cursor:pointer;
+  }
+  .color-option img{width:100%;border-radius:8px;}
+  .color-option.active{
+    border:2px solid #fe2c55;background:#ffe7ed;
+  }
+
+  .rating{margin:12px 0;font-size:15px;color:#444}
+  .rating span{color:#ffb700}
+
+  .section-title{
+    font-weight:700;font-size:18px;margin-top:22px;margin-bottom:8px;
+  }
+
+  .description{
+    font-size:15px;line-height:1.5;color:#444;margin-bottom:20px;
+  }
+
+  .feedback{
+    background:#f9f9f9;padding:12px;border-radius:10px;margin-bottom:12px;border:1px solid #eee;
+  }
+
+  /* Proteções */
+  .protections{
+    background:#fff7e6;padding:16px;border-radius:10px;margin-top:20px;
+    border:1px solid #ffe0b3;font-size:14px;
+  }
+  .protections li{margin:6px 0}
+
+  /* Footer */
+  .footer{
+    position:fixed;bottom:0;left:0;width:100%;
+    background:#fff;border-top:1px solid #ddd;
+    display:flex;gap:10px;padding:12px;
+  }
+  .btn-buy{
+    flex:1;background:#fe2c55;color:#fff;border:0;
+    padding:14px;border-radius:30px;font-size:17px;font-weight:700;
+  }
+  .btn-cart{
+    width:56px;height:56px;border-radius:50%;background:#ffe7ed;
+    border:0;font-size:26px;color:#fe2c55;font-weight:900;
+  }
+</style>
+
+<script>
+  function selectColor(color){
+    document.getElementById("opt-white").classList.remove("active");
+    document.getElementById("opt-black").classList.remove("active");
+
+    document.getElementById("opt-" + color).classList.add("active");
+
+    let carousel = document.getElementById("carousel");
+
+    if(color === "white"){
+      carousel.scrollTo({left:0, behavior:'smooth'});
+    } else {
+      carousel.scrollTo({left:window.innerWidth, behavior:'smooth'});
+    }
+  }
+</script>
+</head>
+<body>
+
+<!-- Topo -->
+<div class="top-bar">
+  <span style="font-size:22px;">←</span>
+  <div class="icons">
+    <span>⇪</span>
+    <span>🛒</span>
+    <span>⋯</span>
+  </div>
+</div>
+
+<!-- Carrossel -->
+<div id="carousel" class="carousel">
+  <div class="slide"><img src="https://d1sfzvg6s5tf2e.cloudfront.net/Custom/Content/Products/93/18/9318_videogame-sony-ps5-slim-disc-imp_m1_638628706603103089.webp"></div>
+  <div class="slide"><img src="https://images.kabum.com.br/produtos/fotos/404417/tampas-de-console-playstation-5-edicao-digital-midnight-black-1000029752_1670963717_gg.jpg"></div>
+</div>
+
+<!-- Preço -->
+<div class="price-card">
+  <div class="row-between">
+    <div class="price-big">R$ 399,90</div>
+    <div style="font-size:12px;">🔥 Novos clientes apenas</div>
+  </div>
+  <div class="old-price">R$ 4.174,90</div>
+  <div style="margin-top:8px;font-size:14px;">6x de R$ 66,65 sem juros</div>
+</div>
+
+<!-- BLOCO IGUAL AO DA FOTO -->
+<div style="padding:16px;border-bottom:8px solid #f5f5f5;">
+
+  <!-- Frete -->
+  <div style="display:flex;align-items:center;gap:10px;font-size:14px;margin-bottom:8px;">
+    <span style="background:#e0ffe8;color:#18a34a;padding:3px 8px;border-radius:6px;font-size:12px;">Frete grátis</span>
+    <span>Receba até 15–20 de dez</span>
+  </div>
+  <div style="font-size:12px;color:#777;text-decoration:line-through;margin-bottom:14px;">
+    Taxa de envio: R$ 18,10
+  </div>
+
+  <!-- Proteção do cliente -->
+  <div style="background:#fff7e6;border:1px solid #ffe0b3;padding:14px;border-radius:10px;margin-bottom:20px;">
+    <strong style="font-size:15px;">🛡 Proteção do cliente</strong>
+    <ul style="font-size:14px;margin-top:8px;padding-left:18px;line-height:1.6;">
+      <li>Devolução gratuita</li>
+      <li>Pagamento seguro</li>
+      <li>Reembolso automático por cancelamento</li>
+      <li>Cupom por atraso na coleta</li>
+    </ul>
+  </div>
+
+  <!-- Ofertas -->
+  <div style="font-size:16px;font-weight:700;margin-bottom:12px;">Ofertas</div>
+
+  <div style="border:1px solid #ddd;padding:14px;border-radius:10px;margin-bottom:20px;display:flex;justify-content:space-between;align-items:center;">
+    <div>
+      <div style="font-size:15px;font-weight:700;">Cupom de envio</div>
+      <div style="font-size:13px;color:#666;margin-top:4px;">Desconto de R$ 20 no frete em pedidos acima de R$ 29</div>
+    </div>
+    <button style="background:#fff;border:1px solid #fe2c55;color:#fe2c55;padding:6px 16px;border-radius:8px;font-size:14px;font-weight:600;">
+      Usar
+    </button>
+  </div>
+
+  <div style="display:flex;justify-content:space-between;align-items:center;border:1px solid #ddd;padding:14px;border-radius:10px;">
+    <div style="font-size:15px;font-weight:700;">10% OFF</div>
+    <div style="font-size:13px;color:#777;">nos pedidos acima de R$ 59</div>
+  </div>
+
+</div>
+
+<!-- Conteúdo -->
+<div class="content">
+
+  <div class="tag" style="margin-bottom:10px;">Desconto de 10%, máximo R$ 25</div>
+
+  <h2 style="font-size:20px;font-weight:700">
+    Console PS5 Slim 1TB (com leitor de disco)
+  </h2>
+
+  <div class="subtitle">15 vendidos</div>
+
+  <!-- Cor -->
+  <div><strong>Cor:</strong></div>
+  <div class="color-boxes">
+    <div id="opt-white" class="color-option active" onclick="selectColor(&#39;white&#39;)">
+      <img src="https://d1sfzvg6s5tf2e.cloudfront.net/Custom/Content/Products/93/18/9318_videogame-sony-ps5-slim-disc-imp_m1_638628706603103089.webp">
+      Branco
+    </div>
+
+    <div id="opt-black" class="color-option" onclick="selectColor(&#39;black&#39;)">
+      <img src="https://images.kabum.com.br/produtos/fotos/404417/tampas-de-console-playstation-5-edicao-digital-midnight-black-1000029752_1670963717_gg.jpg">
+      Preto
+    </div>
+  </div>
+
+  <!-- Avaliações -->
+  <div class="rating">
+    ⭐⭐⭐⭐⭐ <span>4.9</span> • 2.847 avaliações
+  </div>
+
+  <!-- Descrição -->
+  <div class="section-title">Descrição</div>
+  <div class="description">
+    O PlayStation 5 Slim oferece desempenho de nova geração em um design mais compacto.
+    Com SSD ultrarrápido, Ray Tracing, controle DualSense avançado e suporte a jogos em 4K,
+    ele proporciona a experiência mais imersiva já vista em consoles.
+  </div>
+
+  <!-- Feedback de Clientes -->
+  <div class="section-title">Feedback de clientes</div>
+
+  <div class="feedback">
+    ⭐⭐⭐⭐⭐  
+    <br><strong>Marcos A.</strong><br>
+    "Chegou antes do prazo, original e lacrado. Funcionando perfeitamente!"
+  </div>
+
+  <div class="feedback">
+    ⭐⭐⭐⭐⭐  
+    <br><strong>Ana Paula</strong><br>
+    "Produto impecável, vale cada centavo. Recomendo muito."
+  </div>
+
+  <div class="feedback">
+    ⭐⭐⭐⭐⭐  
+    <br><strong>Ricardo S.</strong><br>
+    "Entrega rápida e console perfeito. Melhor compra que fiz!"
+  </div>
+
+</div>
+
+<!-- Footer -->
+<div class="footer">
+  <button class="btn-cart">🛒</button>
+  <a href="https://go.ironpayapp.com.br/fjwzog6r45" style="flex:1;text-decoration:none">
+    <button class="btn-buy">Comprar agora – R$ 399,90</button>
+  </a>
+</div>
+
+
+
+</body></html>
